@@ -26,5 +26,5 @@
 * Доступ к test: Белов, Махмадзиёев
 * Доступ к main: Белов
 ### Схема
-![Git drawio](https://user-images.githubusercontent.com/50876681/160135821-1774e70f-0190-4e87-953d-452e2a4e0e2b.png)
+![Git drawio (1)](https://user-images.githubusercontent.com/50876681/160136341-07af4d26-efac-4128-b806-3f8eab4eb8c7.png)
 
